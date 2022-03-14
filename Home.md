@@ -1,1 +1,1 @@
-Welcome to the ERC721A-Docs wiki!
+https://chiru-labs.github.io/ERC721A/
